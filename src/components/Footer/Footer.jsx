@@ -16,10 +16,7 @@ const Footer = () => {
           <div className="space-y-4 max-w-[300px]">
             <h1 className="text-2xl font-bold">The Coding Journey</h1>
             <p className="text-dark2">
-              TCJ is a platform dedicated to empowering aspiring developers.
-              From beginner tutorials to advanced programming concepts, we
-              provide a comprehensive learning experience designed to help you
-              master coding skills, build projects, and launch your tech career.
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt atque eligendi quos nesciunt nam commodi facere sapiente cum iste quis?
             </p>
           </div>
           {/* second section */}
